@@ -1,5 +1,0 @@
-# Project Admin
-
-# Solution
-
-# Modelling
