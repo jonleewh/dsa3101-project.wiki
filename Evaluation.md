@@ -2,6 +2,9 @@
 * Limitations of the current approach
 * Suggestions for model improvements
 
+### Subgroup A compulsory Question 1
+* putting a qrcode for guests to scan and voice out their feedbacks?
+
 ### Subgroup A Compulsory Question 3
 can use a announcement format for those more popular rides. Guests can take queue numbers and stay around the area while waiting for their turn. There can be cart stalls selling drinks, snacks or games to entertain the guests while they are waiting, which will also be able to generate more revenue to the park.
 * announcement should also thell the next few guests to be there so they can ride in case there are no shows from the called numbers 
