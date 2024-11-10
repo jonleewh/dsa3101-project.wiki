@@ -36,7 +36,7 @@ Evidence of reduced costs through optimized staffing, better resource allocation
 ### Subgroup A compulsory Question 1
 To get timely feedback regarding any aspect of the theme park, there can be a feedback section in the app so that guests are able to voice their opinions at any point in time during their visit. For those without the app, there can also be QR Codes around the park.
 
-
+# Business proposals based on findings
 ### Subgroup A compulsory Question 2
 * for food being not worth part, maybe can use coupons. This one can see based on the survey results to see the price range that people choose and decide based on that. For example if survey shows people normally spend $20 - $40, can give a $5 off $40 voucher 
 * provide more options for guests with specific dietary needs such as vegan
