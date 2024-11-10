@@ -27,3 +27,6 @@ There can also be a section in the app to recommend rides, events and showtimes 
 
 proposal 4(disperse the crowd):
 The theme park can also include some exploration games like going around the theme park to collect stamps to disperse the crowds to less popular areas. Plots can be incorporated in the exploration games to make this more interactive. 
+
+# Other Solutions for increasing revenue in general
+Assuming the above are implemented, one of the possible choices would be to include a discount coupon as a price for the games. From the survey reposnses, 64.8% responded that they did not buy souvenirs from their last visit. In giving out souvenir shop discount coupons, we can encourage more guests to visit the souvenir shop, thereby increasing the chances of them purchasing souvenirs, generating more revenue. 
