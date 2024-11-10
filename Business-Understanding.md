@@ -14,3 +14,22 @@ Moreover theme parks frequently encounter bottlenecks in high-traffic areas and 
 # Key stakeholders and their needs
 
 # Success criteria for the project
+To ensure this project meets its objectives, the following success criteria have been established:
+
+### 1. Increased Guest Satisfaction Score: 
+Measured through implementation of surveys and guest feedback prior to solutions. Post solutions satisfaction score is then projected through running simulations and machine learning models. A measurable increase in satisfaction scores will indicate that the project has successfully enhanced the guest experience.
+
+### 2. Reduction in Average Wait Times: 
+A decrease in average wait times for key attractions and services will demonstrate the project’s effectiveness in optimising guest flow and reducing guest frustration from congestion.
+
+### 3. Improvement in Staff Allocation Efficiency: 
+The project should make informed staffing decisions based on our simulations that optimise resource distribution across high-traffic areas, reducing operational bottlenecks and minimizing wait times.
+
+### 4. Enhanced Guest Personalisation: 
+The ability to personalize guest interactions based on their preferences and behaviors. Success will be measured by increased engagement with targeted services and positive feedback on personalized experiences.
+
+### 5. Revenue Growth: (KIV)
+An increase in average guest spending or repeat visits due to improved guest satisfaction and optimized operations. Revenue growth will demonstrate that the project has not only enhanced the guest experience but also positively impacted the venue's financial performance.
+
+### 6. Operational Cost Savings: (KIV)
+Evidence of reduced costs through optimized staffing, better resource allocation, and efficient guest management. Cost savings will be tracked to show tangible benefits from improved operational efficiency.
