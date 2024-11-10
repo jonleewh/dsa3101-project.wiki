@@ -7,7 +7,13 @@ To gain a comprehensive understanding of the guest journey and factors impacting
 * Universal Studio Singapore wait times
 * 
 #  Data dictionary
+To maintain consistency and understanding across the team, we created a data dictionary that outlines key variables, their definitions, data types, and relevant details.
 #  Initial data exploration findings
+In our initial exploration of the collected datasets, we observed some key trends:
+1. Weather plays an important role in guest experience which aligns with our initial analysis.
+![chart-1](https://github.com/user-attachments/assets/751d10df-1c12-4385-a617-ba1d0138921a)
+
+
 #  Data quality assessment
 #  Understanding
 
