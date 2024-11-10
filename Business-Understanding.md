@@ -36,28 +36,3 @@ Evidence of reduced costs through optimized staffing, better resource allocation
 ### Subgroup A compulsory Question 1
 To get timely feedback regarding any aspect of the theme park, there can be a feedback section in the app so that guests are able to voice their opinions at any point in time during their visit. For those without the app, there can also be QR Codes around the park.
 
-# Business proposals based on findings
-### Subgroup A compulsory Question 2
-* for food being not worth part, maybe can use coupons. This one can see based on the survey results to see the price range that people choose and decide based on that. For example if survey shows people normally spend $20 - $40, can give a $5 off $40 voucher 
-* provide more options for guests with specific dietary needs such as vegan
-* special occasions/anniversary packages that are different from the VIP package. e.g. meals will include celebration or specifically themed, additional meet and greets etc
-
-### Subgroup A Compulsory Question 3
-Proposal 1:
-The theme park can use an announcement format for the more popular rides whereby guests can take queue numbers and stay around the area while waiting for their turn. There can be cart stalls selling drinks, snacks or carnival games to entertain the guests while they are waiting, which will also be able to generate more revenue to the park.
-* announcement should also tell the next few guests to be there so they can ride in case there are no shows from the called numbers
-* the prices for these stalls should also be on the cheaper side so that the guests will be more willing to pay
-* The game stalls can have a 'everyone wins something' concept. The prizes can range from a simple candy if the guests do not successfully pass the game or they can even win coupons such as having a free drink upgrade at any F&B outlet.
-* con: space is needed for the area outside the ride
-
-
-
-Proposal 2:
-can include a photo booth that has ride specific filters in the queues of some rides e.g. mummy ride has an egypt themed filter. Photo booth will be places at a certain position in the queue, with a person to man the booth and make sure they do not hog up the queue by taking too long to take pictures(setting a time limit and making sure they adhere to it). If they are satisfied with the picture, they will have to pay a small price for the picture, otherwise, continue queueing.
-
-Proposal 3:
-Providing different maps for different demographics. For example, giving a map that indicates which rides children can ride or a map that indicates the location of handicapped toilets. A soft copy can also be provided in the app or a hard copy at the entrance of the theme park for those without the app.
-There can also be a section in the app to recommend rides, events and showtimes based on their preferences. For example, giving them suggestions on rides based on whether they visit with children or whether they prefer roller coasters or sightseeing etc.
-
-proposal 4(disperse the crowd):
-The theme park can also include some exploration games like going around the theme park to collect stamps to disperse the crowds to less popular areas. Plots can be incorporated in the exploration games to make this more interactive. 
