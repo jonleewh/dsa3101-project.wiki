@@ -1,8 +1,8 @@
-* Data sources and collection methods
-* Data dictionary
-* Initial data exploration findings
-* Data quality assessment
-* Understanding
+#  Data sources and collection methods
+#  Data dictionary
+#  Initial data exploration findings
+#  Data quality assessment
+#  Understanding
 
 
 
