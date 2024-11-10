@@ -1,4 +1,8 @@
 #  Data sources and collection methods
+To gain a comprehensive understanding of the guest journey and factors impacting satisfaction, we gathered data from multiple sources.
+
+1. **Guest Experience Survey:** We conducted a survey to collect detailed insights into guests' experiences, preferences, expectations, and satisfaction levels across various aspects of the theme park journey. This survey data helps us understand firsthand guest feedback and sentiments on specific attractions, amenities, and services.
+2. **External Data Sources:** 
 #  Data dictionary
 #  Initial data exploration findings
 #  Data quality assessment
