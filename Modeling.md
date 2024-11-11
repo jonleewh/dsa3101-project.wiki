@@ -1,8 +1,9 @@
 # Modeling
-
+### **Subgroup B**
+Modelling was introduced in our project as a solution to identifying the most prominent factor affecting guest satisfactions. It is an important decision to make as it helps us to make an informed business decision in optimizing resource allocation in the theme park and minimising waiting time of guests, which can improve guest satisfaction. After determining the importance of each proposed factor, we require another type of machine learning model that could assist us in predicting the satisfaction scores of guests to simulate a dynamic theme park environment. 
 ## Modeling Techniques Considered
-- [Technique 1] - Brief description
-- [Technique 2] - Brief description
+- [Random Forest Regressor] - Random forest regressor is a machine learning model based on an ensemble of de
+- [Linear Regression] - Brief description
 - [Technique 3] - Brief description
 
 ## Model Selection Criteria
