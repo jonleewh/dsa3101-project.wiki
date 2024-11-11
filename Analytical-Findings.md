@@ -4,6 +4,8 @@
 
 # Business proposals
 ### Subgroup A compulsory Question 2
+![Q2-1](https://github.com/user-attachments/assets/2240fa9b-c6d7-4a31-b1b8-cf01bbaab3ca)
+
 * for food being not worth part, maybe can use coupons. This one can see based on the survey results to see the price range that people choose and decide based on that. For example if survey shows people normally spend $20 - $40, can give a $5 off $40 voucher 
 * provide more options for guests with specific dietary needs such as vegan
 * special occasions/anniversary packages that are different from the VIP package. e.g. meals will include celebration or specifically themed, additional meet and greets etc
