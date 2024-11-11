@@ -19,9 +19,14 @@
 ### Subgroup A Compulsory Question 3
 Sankey diagrams:
 ![Q3-1](https://github.com/user-attachments/assets/a057f9b5-ff92-4c77-a578-f9e15c97490c)
-
+Sci-fi City, first 5 activities
+![Q3-2A](https://github.com/user-attachments/assets/2e1f25f1-a743-4f06-864a-8f758e1767de)
+Sci-Fi City, top 3 activities only
+![Q3-2B](https://github.com/user-attachments/assets/72db6993-66c3-4f6a-8667-7bd7b9414111)
 ![Q3-3](https://github.com/user-attachments/assets/f578b23e-722d-4cb6-93be-3989e94e25ec)
-
+![Q3-Far Far Away](https://github.com/user-attachments/assets/636b695a-cd46-45e2-9dff-ef5e8402d268)
+![Q3-Lost World](https://github.com/user-attachments/assets/eabda679-ddf7-4b1d-ac07-7a3b61810b3a)
+![Q3-New York](https://github.com/user-attachments/assets/567144d4-1686-4cc6-b54e-b1ea7b3bd85d)
 
 Proposal 1:
 The theme park can use an announcement format for the more popular rides whereby guests can take queue numbers and stay around the area while waiting for their turn. There can be cart stalls selling drinks, snacks or carnival games to entertain the guests while they are waiting, which will also be able to generate more revenue to the park.
