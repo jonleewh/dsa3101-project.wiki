@@ -5,6 +5,12 @@
 # Business proposals
 ### Subgroup A compulsory Question 2
 ![Q2-1](https://github.com/user-attachments/assets/2240fa9b-c6d7-4a31-b1b8-cf01bbaab3ca)
+![Q2-2](https://github.com/user-attachments/assets/4fc7e9c4-68a0-41a6-850f-1b9e20f8bb21)
+![Q2-3](https://github.com/user-attachments/assets/6367b5ac-0f16-458a-bd5d-12f53e393629)
+![Q2-4](https://github.com/user-attachments/assets/8a45a4dd-d2ff-46bb-93e5-efffdcaad909)
+![Q2-5](https://github.com/user-attachments/assets/e4873de2-064d-434e-84d3-aaf8f4530f93)
+![Q2-6](https://github.com/user-attachments/assets/35a2ec69-e988-475a-ab99-84696a7a220a)
+
 
 * for food being not worth part, maybe can use coupons. This one can see based on the survey results to see the price range that people choose and decide based on that. For example if survey shows people normally spend $20 - $40, can give a $5 off $40 voucher 
 * provide more options for guests with specific dietary needs such as vegan
