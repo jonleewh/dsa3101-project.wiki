@@ -35,4 +35,3 @@ The key steps are outlined as follow:
 - Assess the distribution of responses for each question. Unexpected skewness, such as all respondents giving the same satisfaction rating, might indicate bias or survey design issues.
 
 #  Understanding
-
