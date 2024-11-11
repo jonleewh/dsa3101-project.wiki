@@ -4,12 +4,12 @@
 
 # Business proposals
 ### Subgroup A compulsory Question 2
-* 1. 1. ![Q2-1](https://github.com/user-attachments/assets/2240fa9b-c6d7-4a31-b1b8-cf01bbaab3ca)
-* 1. 1. ![Q2-2](https://github.com/user-attachments/assets/4fc7e9c4-68a0-41a6-850f-1b9e20f8bb21)
-* 1. 1. ![Q2-3](https://github.com/user-attachments/assets/6367b5ac-0f16-458a-bd5d-12f53e393629)
-* 1. 1. ![Q2-4](https://github.com/user-attachments/assets/8a45a4dd-d2ff-46bb-93e5-efffdcaad909)
-* 1. 1. ![Q2-5](https://github.com/user-attachments/assets/e4873de2-064d-434e-84d3-aaf8f4530f93)
-* 1. 1. ![Q2-6](https://github.com/user-attachments/assets/35a2ec69-e988-475a-ab99-84696a7a220a)
+* ![Q2-1](https://github.com/user-attachments/assets/2240fa9b-c6d7-4a31-b1b8-cf01bbaab3ca)
+* ![Q2-2](https://github.com/user-attachments/assets/4fc7e9c4-68a0-41a6-850f-1b9e20f8bb21)
+* ![Q2-3](https://github.com/user-attachments/assets/6367b5ac-0f16-458a-bd5d-12f53e393629)
+* ![Q2-4](https://github.com/user-attachments/assets/8a45a4dd-d2ff-46bb-93e5-efffdcaad909)
+* ![Q2-5](https://github.com/user-attachments/assets/e4873de2-064d-434e-84d3-aaf8f4530f93)
+* ![Q2-6](https://github.com/user-attachments/assets/35a2ec69-e988-475a-ab99-84696a7a220a)
 
 
 * for food being not worth part, maybe can use coupons. This one can see based on the survey results to see the price range that people choose and decide based on that. For example if survey shows people normally spend $20 - $40, can give a $5 off $40 voucher 
@@ -17,6 +17,12 @@
 * special occasions/anniversary packages that are different from the VIP package. e.g. meals will include celebration or specifically themed, additional meet and greets etc
 
 ### Subgroup A Compulsory Question 3
+Sankey diagrams:
+![Q3-1](https://github.com/user-attachments/assets/a057f9b5-ff92-4c77-a578-f9e15c97490c)
+
+![Q3-3](https://github.com/user-attachments/assets/f578b23e-722d-4cb6-93be-3989e94e25ec)
+
+
 Proposal 1:
 The theme park can use an announcement format for the more popular rides whereby guests can take queue numbers and stay around the area while waiting for their turn. There can be cart stalls selling drinks, snacks or carnival games to entertain the guests while they are waiting, which will also be able to generate more revenue to the park.
 * announcement should also tell the next few guests to be there so they can ride in case there are no shows from the called numbers
